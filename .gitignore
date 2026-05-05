@@ -1,0 +1,15 @@
+# Dependencies
+products/node_modules/
+
+# Production
+products/dist/
+products/dist-ssr/
+
+# Logs
+*.log
+npm-debug.log*
+
+# System/IDE
+.DS_Store
+.vscode/
+.idea/
